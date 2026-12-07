@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESPONSIVE</title>
+    <style>
+        #responsive {
+            width: 75%;
+            height: 150px;
+            background-color: cadetblue;
+            margin: auto;
+
+
+        }
+
+        @media screen and(max-width:767px) {
+            #responsive {
+                width: 90%;
+                background-color: orange;
+
+            }
+        }
+
+        @media screen and(max-width:479px) {
+            #responsive {
+                width: 95%;
+                background-color: black;
+
+
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="responsive"></div>
+</body>
+
+</html>
